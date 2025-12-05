@@ -1,0 +1,14 @@
+{
+	"name": "My Hyprland Rice DEV",
+	"id": "com.flokikpg.myhyprlandrice.dev",
+	"description": "",
+	"version":"0.1",
+	"author": "Praveen Sherpa",
+	"homepage": "",
+	"dependencies": "",
+	"source": "Projects/my-hyprland-rice",
+	"subfolder": "dotfiles",
+	"setupscript":"setup.sh",
+	"restore":[],
+	"settings":[]
+}
